@@ -1,8 +1,9 @@
 CART 315 - Prototype 3: Bowldest Baller
 
-This is a 3D puzzle game where the player has to aim and shoot balls to knock down bowling pins. It is inspired by Angry Birds and a pet shooting cannon minigame from the MMORPG Wizard 101. The player chooses one of the three balls and aims before shooting when the power of the throw is at the desired level. The player wins if they destroy all the pins and loses if they do not do so and also run out of balls to throw. The level can be viewed from both the front, where the player aims and throws, and the side, where the entire structure and where the pins are hidden, can be seen. To make the balls balanced, the heavier the ball, the smaller it is.
+This is a 3D puzzle game where the player has to aim and shoot balls to knock down bowling pins. It is inspired by Angry Birds and a pet shooting cannon minigame from the MMORPG Wizard 101. The player chooses one of the three balls and aims before shooting when the power of the throw is at the desired level. The player wins if they destroy all the pins and loses if they do not do so and also run out of balls to throw. The level can be viewed from both the front, where the player aims and throws and the side, where the entire structure and where the pins are hidden, can be seen. To make the balls balanced, the heavier the ball, the smaller it is.
 
 To play this game, start with the scene 'Menu', set the aspect ratio to 16:9, and activate Maximize on Play for the best experience.
+The name is a pun on boldest as in daring and bowl as in bowling. Baller is a pun on the bowling ball and the term baller which means someone who is cool for being rich, indicating that the player is a cool and daring bowling player.
 
 The design question of this game is: if the player can choose what ball to use and in what order to tackle a physics puzzle similar to Angry Birds but in 3D, what type of strategy would they employ?
 
