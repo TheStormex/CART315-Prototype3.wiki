@@ -7,7 +7,7 @@ The name is a pun on boldest as in daring and bowl as in bowling. Baller is a pu
 
 The design question of this game is: if the player can choose the order of projectiles to use to tackle a physics puzzle similar to Angry Birds but in 3D, what type of strategy would they employ? How does the third dimension change how the player plan their moves? 
 
-I remember player many Angry Birds games and always thought about how it would be different if such a game was 3D. With an additional dimension, the game would be more complex. I want to make the game be easy to pick up and play despite the challenges posed by the third dimension while using the third dimension to make the game stand out from Angry Birds. For instance, I put the walls on the side and encourage the player to ricochet the ball to hit pins hidden behind heavy blocks.
+I remember playing many Angry Birds games and always thought about how it would be different if such a game was 3D. With an additional dimension, the game would be more complex. I want to make the game be easy to pick up and play despite the challenges posed by the third dimension while using the third dimension to make the game stand out from Angry Birds. For instance, I put the walls on the side and encourage the player to ricochet the ball to hit pins hidden behind heavy blocks.
 
 Playtest Questions:
 1. Did you begin by using the side view to find where the pins are before aiming and throwing to hit them?
